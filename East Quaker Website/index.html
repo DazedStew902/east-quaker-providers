@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- =========================================================
+         EAST QUAKER PROVIDERS
+         Landing Page
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      The Providers at East Quaker | Mental Health Professionals in Orchard Park, NY
+    </title>
+
+    <meta
+      name="description"
+      content="The Providers at East Quaker are a group of psychologists, social workers, and licensed mental health counselors serving individuals, children, adolescents, families, and couples in Orchard Park, NY."
+    />
+
+    <!-- =========================================================
+         STYLESHEETS
+    ========================================================== -->
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+
+    <!-- =========================================================
+         SCRIPTS
+    ========================================================== -->
+
+    <script src="js/main.js" defer></script>
+  </head>
+
+      <!-- =========================================================
+         PRIVATE PRACTICE CTA POPUP
+    ========================================================== -->
+
+    <div class="popup-overlay" id="practice-popup" aria-hidden="true">
+        <div
+            class="popup-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="practice-popup-title"
+            aria-describedby="practice-popup-description"
+        >
+            <button
+                class="popup-close"
+                id="popup-close"
+                type="button"
+                aria-label="Close popup"
+            >
+                &times;
+            </button>
+
+            <p class="popup-eyebrow">Now Welcoming Providers</p>
+
+            <h2 class="popup-title" id="practice-popup-title">
+                Thinking about opening a private practice?
+            </h2>
+
+            <p class="popup-text" id="practice-popup-description">
+                The Providers at East Quaker are actively looking for clinicians
+                interested in occupying private office space. If you are
+                exploring the next step in your practice, we would love to
+                connect.
+            </p>
+
+            <div class="popup-actions">
+                <a
+                    class="button button--primary"
+                    href="mailto:ksanborn@eastquaker.com"
+                >
+                    Email Us
+                </a>
+
+                <a
+                    class="button button--secondary"
+                    href="tel:17165399232"
+                >
+                    Call 716-539-9232
+                </a>
+            </div>
+        </div>
+    </div>
+
+  <body>
+ <!-- =========================================================
+     SITE HEADER
+========================================================== -->
+
+<header class="site-header">
+    <div class="site-header__inner">
+        <a
+            class="site-logo"
+            href="index.html"
+            aria-label="East Quaker Providers home"
+        >
+            <img
+                class="site-logo__mark"
+                src="images/logo.png"
+                alt="East Quaker Providers logo"
+            >
+
+            <span class="site-logo__text">
+                The Providers at East Quaker
+            </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/providers/">Providers</a>
+            <a href="/servcies/">Services</a>
+            <a href="/forms/">Intake & Insurance</a>
+            <a href="/join/">Join Us</a>
+            <a href="/contact/">Contact</a>
+        </nav>
+
+        <!-- =====================================================
+             MOBILE RADIAL MENU TRIGGER
+        ====================================================== -->
+
+        <button
+            class="radial-menu-toggle"
+            id="radial-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="radial-menu"
+            aria-label="Open mobile navigation"
+        >
+            <span class="radial-menu-toggle__dot radial-menu-toggle__dot--center"></span>
+            <span class="radial-menu-toggle__dot radial-menu-toggle__dot--one"></span>
+            <span class="radial-menu-toggle__dot radial-menu-toggle__dot--two"></span>
+        </button>
+    </div>
+</header>
+
+<!-- =========================================================
+     MOBILE RADIAL MENU
+========================================================== -->
+
+<div class="radial-menu" id="radial-menu" aria-hidden="true">
+    <div class="radial-menu__backdrop" data-radial-close></div>
+
+    <div class="radial-menu__panel">
+    <div class="radial-menu__orb"></div>
+
+    <div class="radial-menu__brand">
+        <img
+            class="radial-menu__brand-mark"
+            src="images/logo.png"
+            alt="East Quaker Providers logo"
+        >
+    </div>
+
+    <nav class="radial-menu__nav" aria-label="Mobile navigation">
+            <a class="radial-menu__link radial-menu__link--1" href="/">Home</a>
+            <a class="radial-menu__link radial-menu__link--2" href="/providers/">Providers</a>
+            <a class="radial-menu__link radial-menu__link--3" href="/services/">Services</a>
+            <a class="radial-menu__link radial-menu__link--4" href="/forms/">Intake & Insurance</a>
+            <a class="radial-menu__link radial-menu__link--5" href="/join/">Join Us</a>
+            <a class="radial-menu__link radial-menu__link--6" href="/contact/">Contact</a>
+        </nav>
+    </div>
+</div>
+
+    <!-- =========================================================
+         MAIN CONTENT
+    ========================================================== -->
+    <main>
+      <!-- =====================================================
+     HERO SECTION
+===================================================== -->
+
+      <section class="hero">
+        <div class="hero__content">
+          <div class="hero__text-block">
+    <h1 class="reveal">
+        Compassionate care for individuals, families, children, and couples.
+    </h1>
+
+    <p class="hero__text reveal reveal-delay-1">
+        The Providers at East Quaker are a collaborative group of
+        psychologists, social workers, and licensed mental health
+        counselors offering behavioral and mental health services in the
+        village of Orchard Park.
+    </p>
+
+    <div class="hero__actions reveal reveal-delay-2">
+        <a class="button button--secondary" href="/providers/">
+            Meet Our Providers
+        </a>
+    </div>
+</div>
+        </div>
+      </section>
+      <div class="page-flow">
+        <!-- =====================================================
+         INTRO SECTION
+    ====================================================== -->
+
+        <section class="section intro-section">
+         <div class="section__inner">
+    <p class="section__eyebrow reveal">The Providers at East Quaker</p>
+
+    <h2 class="reveal reveal-delay-1">
+        Experienced support for the needs of our community.
+    </h2>
+
+    <p class="reveal reveal-delay-2">
+        Our providers serve children, adolescents, adults, families, and
+        couples through a range of therapy services. Each provider brings
+        their own background, specialties, and approach to care.
+    </p>
+</div>
+        </section>
+
+        <!-- =====================================================
+     WHO WE SUPPORT
+===================================================== -->
+
+        <section class="section support-overview">
+          <div class="section__inner">
+    <p class="section__eyebrow reveal">Who We Support</p>
+
+    <h2 class="reveal reveal-delay-1">
+        Care designed around people, not just symptoms.
+    </h2>
+
+    <div class="support-columns">
+        <article class="support-card reveal">
+            <h3>Children & Adolescents</h3>
+            <p>
+                Support for emotional, behavioral, developmental, academic,
+                and social challenges.
+            </p>
+        </article>
+
+        <article class="support-card reveal reveal-delay-1">
+            <h3>Adults</h3>
+            <p>
+                Care for anxiety, depression, life transitions, relationship
+                concerns, and personal growth.
+            </p>
+        </article>
+
+        <article class="support-card reveal reveal-delay-2">
+            <h3>Couples & Families</h3>
+            <p>
+                Guidance for communication, conflict, family dynamics,
+                connection, and change.
+            </p>
+        </article>
+    </div>
+
+    <p class="support-overview__note reveal reveal-delay-2">
+        Our team also supports clients navigating trauma, ADHD, eating
+        disorders, developmental concerns, and other emotional or
+        behavioral challenges.
+    </p>
+</div>
+        </section>
+
+        <!-- =====================================================
+             CONTACT CTA
+        ====================================================== -->
+
+        <section class="section contact-cta">
+     <div class="section__inner">
+    <h2 class="reveal">
+        Interested in learning more or scheduling an appointment?
+    </h2>
+
+    <p class="reveal reveal-delay-1">
+        Contact The Providers at East Quaker to connect with the office and learn
+        more about availability, providers, intake paperwork, and
+        insurance.
+    </p>
+
+    <div class="contact-cta__actions reveal reveal-delay-2">
+        <a class="button button--primary" href="mailto:ksanborn@eastquaker.com">
+            Email Us
+        </a>
+
+        <a class="button button--secondary" href="tel:17165399232">
+            Call 716-539-9232
+        </a>
+    </div>
+</div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- =========================================================
+         SITE FOOTER
+    ========================================================== -->
+
+    <!-- =========================================================
+     SITE FOOTER
+========================================================== -->
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <div class="site-footer__grid">
+
+            <div class="site-footer__brand">
+                <a class="site-footer__logo" href="index.html">
+                    The Providers at East Quaker
+                </a>
+
+                <p class="site-footer__description">
+                    Compassionate behavioral and mental health services for
+                    children, adolescents, adults, couples, and families in
+                    Orchard Park, New York.
+                </p>
+            </div>
+
+            <div class="site-footer__column">
+                <p class="site-footer__heading">Contact</p>
+
+                <address class="site-footer__contact">
+                    6556 East Quaker Street<br>
+                    Orchard Park, NY 14127
+                </address>
+
+                <p>
+                    <a href="tel:17165399232">716-539-9232</a>
+                </p>
+
+                <p>
+                    <a href="mailto:ksanborn@eastquaker.com">
+                        ksanborn@eastquaker.com
+                    </a>
+                </p>
+            </div>
+
+            <div class="site-footer__column">
+                <p class="site-footer__heading">Explore</p>
+
+                <nav class="site-footer__nav" aria-label="Footer navigation">
+                    <a href="/">Home</a>
+                    <a href="/providers/">Providers</a>
+                    <a href="/services/">Services</a>
+                    <a href="/forms/">Intake & Insurance</a>
+                    <a href="/join/">Join Us</a>
+                    <a href="/contact/">Contact</a>
+                </nav>
+            </div>
+
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>&copy; 2026 The Providers at East Quaker. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+  </body>
+</html>
